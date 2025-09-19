@@ -10,7 +10,7 @@ const PORT = process.env.PORT || 5000;
 // MongoDB Connection
 const db = async () => {
   try {
-    await mongoose.connect("mongodb://localhost:27017/IRCTC");
+    await mongoose.connect("mongodb://127.0.0.1:27017/IRCTC");
     console.log("MongoDB connected successfully");
   } catch (error) {
     console.error("MongoDB connection error:", error.message);
